@@ -1,0 +1,123 @@
+/* PAGE BACKGROUND */
+
+body {
+    margin: 0;
+    background: #d9d9d9;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111;
+}
+
+
+/* MAIN PAGE CONTAINER
+   Keeps the whole page narrow like the brief */
+.page {
+    width: 850px;
+    margin: auto;
+    padding: 10px 0 30px; 
+}
+
+
+/* HEADER */
+header {
+    text-align: center;
+}
+
+/* Main page title */
+header h1 {
+    font-size: 52px;
+    margin: 10px 0;
+}
+
+/* Navigation spacing */
+nav {
+    margin-bottom: 15px;
+}
+
+/* Navigation links */
+nav a {
+    margin: 0 25px;
+    font-size: 13px;
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+
+/* INTRO SECTION
+   Text wraps around the cow image */
+
+.intro {
+    font-size: 20px;      /* smaller text size */
+    line-height: 1;     /* line spacing */
+    margin-top: 10px;
+}
+
+/* Space between the two paragraphs */
+.intro p {
+    margin: 0 0 28px;
+}
+
+/* Cow image container */
+.intro-figure {
+    float: right;         /* pushes image to the right */
+    width: 420px;         /* cow image size */
+    margin: 0 0 12px 25px; /* space between image and text */
+}
+
+/* Cow image itself */
+.intro-figure img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+
+/* VIDEO + ROAD ROW
+   70% / 30% layout*/
+.row-video {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    margin-top: 0px;
+}
+
+/* Video and image sizing */
+.row-video video,
+.row-video img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/*CAMERA + MOUNTAINS ROW
+   30% / 70% layout */
+.row-gallery-one {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    margin-top: 0px;
+}
+
+/* Image sizing for this row */
+.row-gallery-one img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* LANDSCAPE + CARS ROW
+   70% / 30% layout*/
+.row-gallery-two {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    margin-top: 0px;
+}
+
+/* Image sizing for this row */
+.row-gallery-two img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}

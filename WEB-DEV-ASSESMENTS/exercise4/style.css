@@ -1,0 +1,131 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    background: #628862b4; /* bright pink background like screenshot */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 1000;
+}
+
+/* Narrow page column */
+.page {
+    width: 240px;
+    margin: 0 auto 0 385px;   /* moves page to the middle */
+    padding-top: 8px;
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: center;  /* centers the header divider */
+    align-items: center;
+    position: relative;  /* allows absolute positioning of the cart icon */
+}
+
+/* Decorative divider image */
+.divider {
+    width: 220px;    /* bigger divider */
+    display: block;   /* centers the image */
+    margin: 0 auto;
+    transform: translate(60px);  /* moves divider to the right */
+    filter: brightness(0.6);
+}
+ 
+/* Small shopping icon on the right */
+.cart-link {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-150px);   /* moves basket to the left of the divider */
+    top: 10px;
+    
+}
+
+.cart-link img {
+    width: 40px;
+    height: 40px;
+    display: block;
+}
+
+/*Gallery cards */
+.gallery {
+    display: block;
+}
+
+.photo-card {
+    margin-bottom: 8px;
+}
+
+/* Main photos */
+.photo-card img {
+    width: 400px;    /* bigger image */
+    height: auto;    /* Keeps correct proportion */
+    display: block;
+    margin: 0  /* moves image sligtly to the left */
+}
+
+/* Caption blocks under images */
+.caption {
+    width: 200px;
+    margin-left: 100px;  /* moves caption to the right */
+    background: #cec4c8;
+    color: #6478df;
+    font-size: 14px;  /* bigger text */
+    line-height: 1.1;
+    padding: 3px 4px;
+    box-sizing: border-box;
+}
+
+/* Small label button under each caption */
+.photo-card button {
+    display: block;
+    width: 110px;
+    margin: 10px auto 10px 140px;  /* moves button a bit to the right */
+    padding: 6px 10px;
+    font-size: 14px;
+    background: #ecebef;
+    border-radius: 5px solid #eeebeb;
+    color: #030303;
+    cursor: pointer;
+}
+
+.photo-card button:focus,
+.photo-card button:hover {
+    outline: 2px solid #000;
+}
+
+/* Footer */
+.site-footer {
+    margin-top: 10px;
+    color: #fff;
+    font-size: 11px;
+    text-align: right;  /* moves everything to the right */
+}
+
+.site-footer p {
+    margin: 0 0 6px 0;
+    font-weight: bold;
+}
+
+/* Footer links list */
+.site-footer ul {
+    margin: 0;
+    padding-right: 10px;
+    list-style-position: inside;
+
+
+.site-footer a {
+    color: rgb(6, 6, 86);
+}
